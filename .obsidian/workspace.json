@@ -1,0 +1,303 @@
+{
+  "main": {
+    "id": "5fa4167dddd992a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "81e4662b937fcb6b",
+        "type": "tabs",
+        "dimension": 36.40939597315436,
+        "children": [
+          {
+            "id": "b89efeccd9f99fa4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Inverse Function Theorem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Inverse Function Theorem"
+            }
+          },
+          {
+            "id": "945cd07b408222d2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Schwarz's Lemma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Schwarz's Lemma"
+            }
+          },
+          {
+            "id": "21c9a83008aba2fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Schwarz's Lemma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Schwarz's Lemma"
+            }
+          },
+          {
+            "id": "c2bc9bd9af129d9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Schwarz's Lemma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Schwarz's Lemma"
+            }
+          },
+          {
+            "id": "b72902a46eac0b54",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cauchy's Theorem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cauchy's Theorem"
+            }
+          },
+          {
+            "id": "a188f68f89a4801c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Weierstrass's Theorem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Weierstrass's Theorem"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "3c54c6ab3b588458",
+        "type": "tabs",
+        "dimension": 63.59060402684564,
+        "children": [
+          {
+            "id": "dc2e163cf2f57379",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "關聯圖檢視"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dc3bc2f4302fc2a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "b687adb6bba3deb6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a6e296c6c37cd3c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "檔案瀏覽器"
+            }
+          },
+          {
+            "id": "21bc04b4bf87338e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜尋"
+            }
+          },
+          {
+            "id": "7d205add0b2ede20",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "書籤"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "317a665a57a7e914",
+    "type": "split",
+    "children": [
+      {
+        "id": "9bf8a7d936eaec9b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04e89326f8100b8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向連結"
+            }
+          },
+          {
+            "id": "f4e3c264e707f094",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "對外連結"
+            }
+          },
+          {
+            "id": "35fe5116f6750a82",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "標籤"
+            }
+          },
+          {
+            "id": "6048a91a4cc11b70",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "所有屬性"
+            }
+          },
+          {
+            "id": "cf9e2ea9ef414639",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大綱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:開啟快速切換": false,
+      "graph:查看關聯圖": false,
+      "canvas:建立新畫布": false,
+      "daily-notes:開啟今天的每日筆記": false,
+      "templates:插入模板": false,
+      "command-palette:開啟命令面板": false,
+      "bases:建立新的 base": false
+    }
+  },
+  "active": "a188f68f89a4801c",
+  "lastOpenFiles": [
+    "Theorems.zip",
+    "Weierstrass's Theorem.md",
+    "Casorati-Weierstrass Theorem.md",
+    "Morera's Theorem.md",
+    "Cauchy's Theorem.md",
+    "Cauchy's Integral Formula.md",
+    "Schwarz Reflection Principle.md",
+    "Inverse Function Theorem.md",
+    "Argument Principle.md",
+    "Cauchy's Residue Theorem.md",
+    "Regularity Theorem.md",
+    "Schwarz's Lemma.md",
+    "Maximum Modulus Principle.md",
+    "Riemann Extension Theorem.md",
+    "Taylor Expansion.md",
+    "Laurent's Theorem.md",
+    "m-sheet Theorem.md",
+    "Identity Theorem.md",
+    "Fundamental Theorem of Algebra.md",
+    "Liouville's theorem.md",
+    "Minimum Modulus Principle.md",
+    "Open Mapping Theorem.md",
+    "Rouche's Theorem.md",
+    "2026-06-08.md",
+    "未命名 1.md",
+    "歡迎.md"
+  ]
+}
