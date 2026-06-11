@@ -1,5 +1,5 @@
 Let $f: \mathbb{D} \rightarrow \bar{\mathbb{D}}$ be holomorphic and $f(0)=0$. Then $\forall z \in \mathbb{D},|f(z)| \le |z|$ and $|f'(0)| \le 1$.
-Moreover, if $|f(z)| = |z|$ for some $z_0 \in \mathbb{D} \setminus \{0\}$ or $|f'(0)| = 1$, then $f(z)=cz$ for some $|c|=1$.
+Moreover, if $|f(z_0)| = |z_0|$ for some $z_0 \in \mathbb{D} \setminus \{0\}$ or $|f'(0)| = 1$, then $f(z)=cz$ for some $|c|=1$.
 
 Steps of proof:
 1. Consider $$g(z)=\begin{cases}\frac{f(z)}{z}, 0<|z|<1 \\ f'(0), z=0\end{cases}$$

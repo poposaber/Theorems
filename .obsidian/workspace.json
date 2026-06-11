@@ -6,7 +6,7 @@
       {
         "id": "81e4662b937fcb6b",
         "type": "tabs",
-        "dimension": 36.40939597315436,
+        "dimension": 36.15771812080537,
         "children": [
           {
             "id": "b89efeccd9f99fa4",
@@ -84,21 +84,35 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Weierstrass's Theorem.md",
+                "file": "Taylor Expansion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Weierstrass's Theorem"
+              "title": "Taylor Expansion"
+            }
+          },
+          {
+            "id": "fd1ecbd14e1bfce1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Existence of log, power root of a function.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Existence of log, power root of a function"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       },
       {
         "id": "3c54c6ab3b588458",
         "type": "tabs",
-        "dimension": 63.59060402684564,
+        "dimension": 63.84228187919463,
         "children": [
           {
             "id": "dc2e163cf2f57379",
@@ -271,33 +285,34 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "a188f68f89a4801c",
+  "active": "fd1ecbd14e1bfce1",
   "lastOpenFiles": [
-    "Theorems.zip",
-    "Weierstrass's Theorem.md",
-    "Casorati-Weierstrass Theorem.md",
-    "Morera's Theorem.md",
-    "Cauchy's Theorem.md",
-    "Cauchy's Integral Formula.md",
-    "Schwarz Reflection Principle.md",
     "Inverse Function Theorem.md",
-    "Argument Principle.md",
-    "Cauchy's Residue Theorem.md",
-    "Regularity Theorem.md",
-    "Schwarz's Lemma.md",
-    "Maximum Modulus Principle.md",
-    "Riemann Extension Theorem.md",
-    "Taylor Expansion.md",
-    "Laurent's Theorem.md",
+    "Existence of logarithm.md",
+    "graph.png",
+    "Existence of log, power root of a function.md",
     "m-sheet Theorem.md",
-    "Identity Theorem.md",
-    "Fundamental Theorem of Algebra.md",
-    "Liouville's theorem.md",
-    "Minimum Modulus Principle.md",
     "Open Mapping Theorem.md",
     "Rouche's Theorem.md",
-    "2026-06-08.md",
-    "未命名 1.md",
-    "歡迎.md"
+    "Weierstrass's Theorem.md",
+    "Taylor Expansion.md",
+    "Identity Theorem.md",
+    "Schwarz's Lemma.md",
+    "Schwarz Reflection Principle.md",
+    "Cauchy's Theorem.md",
+    "Laurent's Theorem.md",
+    "Cauchy's Residue Theorem.md",
+    "Cauchy's Integral Formula.md",
+    "Regularity Theorem.md",
+    "Morera's Theorem.md",
+    "Argument Principle.md",
+    "Maximum Modulus Principle.md",
+    "Minimum Modulus Principle.md",
+    "Riemann Extension Theorem.md",
+    "Casorati-Weierstrass Theorem.md",
+    "Theorems.zip",
+    "Fundamental Theorem of Algebra.md",
+    "Liouville's theorem.md",
+    "2026-06-08.md"
   ]
 }

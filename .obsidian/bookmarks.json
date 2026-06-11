@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1781173287202,
+      "items": [],
+      "title": "open"
+    },
+    {
+      "type": "group",
+      "ctime": 1781173295418,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1781173305922,
+          "path": "Argument Principle.md"
+        }
+      ],
+      "title": "h.s.c"
+    },
+    {
+      "type": "group",
+      "ctime": 1781173299810,
+      "items": [],
+      "title": "region"
+    }
+  ]
+}

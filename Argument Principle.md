@@ -1,5 +1,5 @@
-Suppose $f: \Omega \rightarrow \hat{\mathbb{C}}$ be meromorphic in an open set where $\Omega$ contains a circle $C$ and its interior.
-If $f$ has no zeros and poles on $\mathbb{C}$, then:
+Suppose $f: \Omega \rightarrow \hat{\mathbb{C}}$ be meromorphic in an open set $\Omega$ where $\Omega$ contains a circle $C$ and its interior.
+If $f$ has no zeros and poles on $C$, then:
 $$
 \frac{1}{2 \pi i} \int_C \frac{f'(z)}{f(z)}dz=N_f(0)-N_f(\infty)
 $$

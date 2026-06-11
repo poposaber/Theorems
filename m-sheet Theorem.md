@@ -1,4 +1,4 @@
-Let $f$ be holomorphic and non-constant in a region $\Omega \subseteq \mathbb{C}$. Let $z_0 \in \Omega$ and $w_0:=f(z_0)$. Suppose $z_0$ is a zero of order $m$ of $f(z)-w_0$, then: 
+Let $f$ be holomorphic and non-constant in a region $\Omega \subseteq \mathbb{C}$. Let $z_0 \in \Omega$ and $w_0:=f(z_0)$. Suppose $z_0$ is a zero of order $m$ of $f(z)-w_0$, then:
 
 $\exists \epsilon, \delta>0, \forall w \in D_{\epsilon}^*(w_0), f(z)-w$ has exactly $m$ simple zeros in $D_{\delta}^*(z_0)$.
 

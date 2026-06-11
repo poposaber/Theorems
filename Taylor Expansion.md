@@ -1,4 +1,3 @@
-
 Let $\Omega \subseteq \mathbb{C}$ be open and $f: \Omega \rightarrow \mathbb{C}$ be holomorphic on $\Omega$. Let $\bar{D}_R(z_0) \subseteq \Omega$, then:
 $$
 \forall z \in D_R(z_0), f(z)=\sum_{n=0}^{\infty}a_n(z-z_0)^n
